@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Электронный учебник РО 1.2"><title>Обслуживание и настройка ПК</title>
+<link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body data-theme="dark"><div class="reading" id="reading"></div>
+<header><a class="logo" href="#home"><b>ПК</b><span>ОБСЛУЖИВАНИЕ И НАСТРОЙКА ПК<small>ЭЛЕКТРОННЫЙ УЧЕБНИК · РО 1.2</small></span></a>
+<div><span id="date"></span> <button id="theme" aria-label="Сменить тему">☼</button><button id="menu" aria-label="Открыть меню" aria-expanded="false">☰</button></div></header>
+<div class="layout"><aside id="sidebar"><div class="student"><div class="avatar">СК</div><b>Савчук Ксения</b><span>2 курс · 2ПВТ-25-2</span><p>Изучаю информационные технологии, программирование и устройство компьютера. Интересуюсь настройкой программного обеспечения и практической диагностикой ПК.</p><small>Данные студента можно изменить в index.html</small></div>
+<label for="search">Поиск по темам</label><input id="search" type="search" placeholder="Найти тему..."><div class="progress"><span>Прогресс обучения</span><b id="count">0 / 36</b><div><i id="fill"></i></div></div><nav id="nav"></nav><a href="#news">Новости и тренды ↗</a><a href="#feedback">Обратная связь ↗</a></aside>
+<main><section class="hero" id="home"><div><small>РО 1.2 · УЧЕБНЫЙ МОДУЛЬ</small><h1>Компьютер —<br><em>от устройства до настройки</em></h1><p>Интерактивный учебник по аппаратному и программному обеспечению, установке операционных систем, диагностике и техническому обслуживанию ПК.</p><a class="button" href="#tema-1">Начать обучение →</a><span class="meta">36 тем · 4 раздела · теория и практика</span></div><div class="pc"><div class="screen">CPU<br>RAM<br>SSD</div><div class="stand"></div></div></section>
+<section class="block"><small>ПРОГРАММА</small><h2>Четыре раздела курса</h2><div id="groups" class="groups"></div></section>
+<section class="block"><small>ТЕОРЕТИЧЕСКИЙ МАТЕРИАЛ</small><h2>Все 36 тем</h2><div id="lessons"></div></section>
+<section class="block" id="news"><small>АКТУАЛЬНЫЕ ТЕХНОЛОГИИ</small><h2>Новости и тренды</h2><div class="news">
+<article><small>2024</small><h3>Windows 11 24H2</h3><p>Обновление Windows с новыми функциями и улучшениями безопасности.</p><a href="https://learn.microsoft.com/windows/whats-new/whats-new-windows-11-version-24h2" target="_blank" rel="noopener">Microsoft Learn ↗</a></article>
+<article><small>2024–2025</small><h3>Память DDR5</h3><p>Современный стандарт оперативной памяти с повышенной пропускной способностью.</p><a href="https://www.kingston.com/en/blog/pc-performance/ddr5-overview" target="_blank" rel="noopener">Обзор DDR5 ↗</a></article>
+<article><small>2024–2025</small><h3>PCI Express 5.0</h3><p>Высокоскоростной интерфейс для современных накопителей и устройств расширения.</p><a href="https://www.intel.com/content/www/us/en/products/docs/io/pci-express/pci-express-overview.html" target="_blank" rel="noopener">Материалы Intel ↗</a></article>
+<article><small>Документация</small><h3>UEFI Secure Boot</h3><p>Механизм проверки доверенных компонентов в процессе загрузки.</p><a href="https://learn.microsoft.com/windows-hardware/design/device-experiences/oem-secure-boot" target="_blank" rel="noopener">Microsoft ↗</a></article></div></section>
+<section class="block feedback" id="feedback"><div><small>ОБРАТНАЯ СВЯЗЬ</small><h2>Задать вопрос</h2><p>Форма проверяет поля и показывает результат без отправки на сервер.</p></div>
+<form id="form" novalidate><label for="name">Имя</label><input id="name" placeholder="Твоё имя"><small class="error" id="nameErr"></small>
+<label for="email">Email</label><input id="email" type="email" placeholder="name@example.com"><small class="error" id="emailErr"></small>
+<label for="topic">Тема</label><select id="topic"><option value="">Выбери тему</option></select><small class="error" id="topicErr"></small>
+<label for="message">Сообщение</label><textarea id="message" rows="4" placeholder="Твой вопрос..."></textarea><small class="error" id="messageErr"></small>
+<button class="button">Проверить форму →</button><p id="success" role="status"></p></form></section>
+<footer><b>Обслуживание и настройка ПК</b><span>Савчук Ксения · 2ПВТ-25-2 · 2026</span><a href="#home">Наверх ↑</a></footer></main></div>
+<button id="top" aria-label="Наверх">↑</button><div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true"><div class="shade" data-close></div><div class="dialog"><button data-close aria-label="Закрыть">×</button><h2 id="modalTitle"></h2><div id="modalText"></div></div></div></body></html>
