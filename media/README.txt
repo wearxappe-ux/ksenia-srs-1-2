@@ -1,0 +1,1 @@
+Добавь сюда собственные медиафайлы с указанием источника. Рекомендуемые имена: video/pc-assembly.mp4, video/windows-install.mp4, audio/pc-guide.mp3. Затем вставь на страницу элементы video/audio с controls. Схемы тем формируются средствами HTML/CSS.
